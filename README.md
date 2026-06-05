@@ -339,7 +339,7 @@ Gemini AI automatically extracts information and generates reports.
 
 ---
 
-# ☁️ Cloud Infrastructure
+# Cloud Infrastructure
 
 ### Frontend
 
