@@ -1,4 +1,4 @@
-# 🚦 RouteWise AI – Travel Intelligence, Expense Analytics & AI Reporting Platform
+# RouteWise AI – Travel Intelligence, Expense Analytics & AI Reporting Platform
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
@@ -8,7 +8,7 @@
 
 ---
 
-# 📌 Project Overview
+# Project Overview
 
 **RouteWise AI** is an AI-powered travel intelligence platform that combines smart trip planning, commute intelligence, travel expense management, group expense splitting, route optimization, and automated report generation into a unified cloud-native solution.
 
@@ -18,7 +18,7 @@ Using **Google Gemini AI**, **Google Maps Platform**, **Firebase**, and **Google
 
 ---
 
-# 🎯 Key Objectives
+# Key Objectives
 
 ### Smart Travel Planning
 
@@ -56,7 +56,7 @@ Using **Google Gemini AI**, **Google Maps Platform**, **Firebase**, and **Google
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```mermaid
 graph TD
@@ -104,9 +104,9 @@ O --> U[Executive Summary Report]
 
 ---
 
-# ⚙️ Core Modules
+# Core Modules
 
-## 🗓 Smart Planner
+## Smart Planner
 
 The planning engine allows users to organize travel schedules.
 
@@ -121,7 +121,7 @@ The planning engine allows users to organize travel schedules.
 
 ---
 
-## 🚗 Commute Co-Pilot
+## Commute Co-Pilot
 
 Provides real-time travel intelligence before departure.
 
@@ -142,7 +142,7 @@ Provides real-time travel intelligence before departure.
 
 ---
 
-## 💰 Expense Auditor
+## Expense Auditor
 
 Tracks travel-related spending.
 
@@ -165,7 +165,7 @@ Tracks travel-related spending.
 
 ---
 
-## 👥 Group Expense Splitting
+## Group Expense Splitting
 
 Designed for families, teams, and group travelers.
 
@@ -179,7 +179,7 @@ Designed for families, teams, and group travelers.
 
 ---
 
-## 🤖 AI Optimization Center
+## AI Optimization Center
 
 Analyzes travel behavior and spending patterns.
 
@@ -193,7 +193,7 @@ Analyzes travel behavior and spending patterns.
 
 ---
 
-# 📊 Six Intelligence Reports
+# Six Intelligence Reports
 
 The AI engine automatically generates six professional reports.
 
@@ -284,7 +284,7 @@ Provides:
 
 ---
 
-# 📂 Intelligent Document Processing
+# Intelligent Document Processing
 
 Users can upload:
 
@@ -313,7 +313,7 @@ Gemini AI automatically extracts information and generates reports.
 
 ---
 
-# 🔐 Security Architecture
+# Security Architecture
 
 ### Authentication
 
@@ -375,7 +375,7 @@ Crashlytics
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```text
 ├── lib/
@@ -421,7 +421,7 @@ Crashlytics
 
 ---
 
-# 🚀 Features Roadmap
+# Features Roadmap
 
 ## Phase 1
 
@@ -451,7 +451,7 @@ Crashlytics
 
 ---
 
-# 📈 Scalability Features
+# Scalability Features
 
 ### Cloud Native
 
@@ -479,7 +479,7 @@ Target Capacity:
 
 ---
 
-# 🌐 Live Demo
+# Live Demo
 
 RouteWise AI
 
@@ -487,7 +487,7 @@ https://routewise-ai-112943085983.asia-southeast1.run.app
 
 ---
 
-# 🎯 Business Value
+# Business Value
 
 RouteWise AI helps users:
 
@@ -500,7 +500,7 @@ RouteWise AI helps users:
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 Dhilipan S
 
@@ -512,7 +512,7 @@ Built using Flutter, Firebase, Google Cloud, Google Maps Platform, and Gemini AI
 
 ---
 
-# 📄 License
+# License
 
 MIT License
 
